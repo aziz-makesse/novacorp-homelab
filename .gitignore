@@ -1,0 +1,33 @@
+﻿# Ne jamais publier : identifiants, ISO, disques de VM, sauvegardes (cles VPN), notes internes
+LAB-CREDENTIALS.md
+iso/
+vms/
+backups/
+*.vdi
+*.vbox
+*.vbox-prev
+*.xml
+00-architecture.md
+docs/journal-rapport.md
+docs/cours-novacorp.html
+docs/NovaCorp-Cours-et-Avancement.pdf
+docs/captures-publiees.txt
+
+# Captures : seules celles du README sont publiees
+docs/img/*
+!docs/img/dc01-ad-ou-novacorp.png
+!docs/img/dc01-dns-zone-novacorp-local.png
+!docs/img/fw-console-menu-interfaces.png
+!docs/img/fw-regles-lan-final.webp
+!docs/img/fw-regles-servers-lan.webp
+!docs/img/fw-regles-wireguard-groupe.webp
+!docs/img/srvlnx01-ssh-test-root-refuse.png
+!docs/img/vbox-snapshots-5-vm.png
+!docs/img/vpn-test-blocage-ssh.png
+!docs/img/vpn-test-netconnection.png
+!docs/img/vpn-tunnel-actif-handshake.png
+!docs/img/web01-dmz-isole-timeout.png
+!docs/img/web01-pc01-test-ports-443-80.png
+!docs/img/zabbix-alerte-web01-injoignable.webp
+!docs/img/zabbix-alerte-web01-resolue.webp
+!docs/img/zabbix-monitoring-hosts-trois.webp
