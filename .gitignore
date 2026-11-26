@@ -32,3 +32,5 @@ docs/img/*
 !docs/img/zabbix-alerte-web01-resolue.webp
 !docs/img/zabbix-monitoring-hosts-trois.webp
 !docs/img/dc01-dhcp-scope-options.png
+docs/guide/
+docs/NovaCorp-Guide-Detaille.pdf
