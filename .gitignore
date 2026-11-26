@@ -31,3 +31,4 @@ docs/img/*
 !docs/img/zabbix-alerte-web01-injoignable.webp
 !docs/img/zabbix-alerte-web01-resolue.webp
 !docs/img/zabbix-monitoring-hosts-trois.webp
+!docs/img/dc01-dhcp-scope-options.png

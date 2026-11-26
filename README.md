@@ -1,4 +1,4 @@
-# NovaCorp home lab
+﻿# NovaCorp home lab
 
 A small fictional company (`novacorp.local`) built in VirtualBox: firewall segmentation, Active Directory, a DMZ, monitoring, a VPN, and basic server hardening. Everything runs on one PC.
 
@@ -38,9 +38,11 @@ DHCP for LAN_USERS is served by DC01 through a DHCP relay on FW01.
 
 Domain `novacorp.local` with five departments (one OU and one security group each), ten users, and a separate admin account for day-to-day administration. Created with [`scripts/03-ad-structure.ps1`](scripts/03-ad-structure.ps1).
 
+DHCP scope 10.10.10.100 to 10.10.10.200, handing out the gateway (10.10.10.1), DNS (DC01) and the domain name.
+
 Four GPOs: password policy (12 characters, 90 days, lockout after 5 failures for 15 minutes), screen lock, USB storage blocked for Finance, and advanced audit policy (events 4740 and 4771 for lockouts and Kerberos failures).
 
-<p><img src="docs/img/dc01-ad-ou-novacorp.png" width="49%"> <img src="docs/img/dc01-dns-zone-novacorp-local.png" width="49%"></p>
+<p><img src="docs/img/dc01-ad-ou-novacorp.png" width="32%"> <img src="docs/img/dc01-dns-zone-novacorp-local.png" width="32%"> <img src="docs/img/dc01-dhcp-scope-options.png" width="32%"></p>
 
 ## DMZ
 
