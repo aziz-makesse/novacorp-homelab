@@ -14,6 +14,8 @@ A small fictional company (`novacorp.local`) built in VirtualBox: firewall segme
 
 FW01 runs OPNsense and routes between all zones. Windows Server 2022 for DC01, Debian 13 for the Linux machines.
 
+![Network diagram](docs/img/architecture.svg)
+
 ![FW01 console](docs/img/fw-console-menu-interfaces.png)
 
 ## Firewall
@@ -30,7 +32,7 @@ Default deny. Only the flows below are allowed.
 | DMZ | anywhere | nothing |
 | Admin PC | FW01 | 443 (web UI) |
 
-DHCP for LAN_USERS is served by DC01 through a DHCP relay on FW01.
+DHCP for LAN_USERS is served by DC01 through a DHCP relay on FW01. Full rule tables: [docs/firewall-rules.md](docs/firewall-rules.md).
 
 <p><img src="docs/img/fw-regles-lan-final.webp" width="49%"> <img src="docs/img/fw-regles-servers-lan.webp" width="49%"></p>
 
@@ -81,4 +83,10 @@ SSH on both Debian servers, in `/etc/ssh/sshd_config.d/10-durcissement.conf`:
 
 ## Repository
 
-`scripts/` has the VM creation scripts (VBoxManage) and the AD setup. Lab credentials, ISOs, VM disks and config backups are not included.
+- [`docs/design-decisions.md`](docs/design-decisions.md): why the network is built this way
+- [`docs/firewall-rules.md`](docs/firewall-rules.md): aliases and rules per zone
+- [`docs/tests.md`](docs/tests.md): what was tested and the results
+- [`configs/`](configs): SSH hardening file and WireGuard settings (no keys)
+- [`scripts/`](scripts): VM creation scripts (VBoxManage) and the AD setup
+
+Lab credentials, ISOs, VM disks and config backups are not included.

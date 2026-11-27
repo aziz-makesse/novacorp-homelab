@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<rect width="820" height="470" fill="#ffffff"/>
+<g stroke="#1f6fb2" stroke-width="2" fill="none">
+<path d="M410 235 L410 120"/><path d="M410 235 L220 235"/><path d="M410 235 L600 235"/><path d="M410 235 L410 350"/><path d="M410 235 L150 380"/><path d="M410 235 L670 380"/>
+</g>
+<rect x="335" y="205" width="150" height="60" rx="8" fill="#0e2a47"/>
+<text x="410" y="231" fill="#fff" text-anchor="middle" font-weight="700" font-size="15">FW01 OPNsense</text>
+<text x="410" y="250" fill="#c9d8e8" text-anchor="middle" font-size="11">routing, rules, WireGuard</text>
+<g fill="#eaf2fb" stroke="#1f6fb2" stroke-width="1.5">
+<rect x="310" y="40" width="200" height="80" rx="8"/><rect x="20" y="195" width="200" height="80" rx="8"/><rect x="600" y="195" width="200" height="80" rx="8"/><rect x="310" y="350" width="200" height="80" rx="8"/><rect x="40" y="380" width="220" height="70" rx="8"/><rect x="560" y="380" width="220" height="70" rx="8"/>
+</g>
+<g text-anchor="middle" fill="#0e2a47">
+<text x="410" y="65" font-weight="700">SERVERS 10.10.20.0/24</text><text x="410" y="86">DC01 (AD, DNS, DHCP)</text><text x="410" y="104">SRV-LNX01 (Zabbix)</text>
+<text x="120" y="220" font-weight="700">LAN_USERS 10.10.10.0/24</text><text x="120" y="244">PC01 (Windows 11)</text><text x="120" y="262" font-size="11">DHCP via relay on FW01</text>
+<text x="700" y="220" font-weight="700">DMZ 10.10.30.0/24</text><text x="700" y="244">WEB01 (Nginx, HTTPS)</text><text x="700" y="262" font-size="11">no outbound rules</text>
+<text x="410" y="375" font-weight="700">WAN (VirtualBox NAT)</text><text x="410" y="399">Internet</text><text x="410" y="417" font-size="11">80/443, DNS, NTP only</text>
+<text x="150" y="405" font-weight="700">OOB_MGMT 192.168.56.0/24</text><text x="150" y="425">Admin PC, FW01 web UI (443)</text>
+<text x="670" y="405" font-weight="700">VPN 10.10.50.0/24</text><text x="670" y="425">WireGuard, UDP 51820</text>
+</g>
+</svg>
